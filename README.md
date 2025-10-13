@@ -75,8 +75,8 @@ pip install pandas numpy matplotlib seaborn scikit-learn shap pytorch-tabnet tor
 ## Steps
 1. Clone the repository:
    ```bash
-   git clone [YOUR_REPO_URL]
-   cd [YOUR_REPO_NAME]
+   git clone [https://github.com/syednajum/TabNet-CVD]
+   cd [TabNet-CVD]
 2. Ensure Data Placement: Place the` heart_disease_data(1).csv` file in the correct path as referenced in the notebook.
 3. Launch Jupyter:
    ```bash
