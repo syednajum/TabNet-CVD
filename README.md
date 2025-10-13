@@ -49,13 +49,14 @@ The following classification models were trained and compared:
 
 ## Results
 
-After training and evaluation, **Logistic Regression** demonstrated the strongest performance on the test set among the Scikit-learn models:
+After training and evaluation, **TabNet** demonstrated the strongest performance on the test set among all the models:
 
 | Model | Accuracy | F1-Score |
 | :--- | :--- | :--- |
-| **Logistic Regression** | **85.2%** | **0.86** |
+| Logistic Regression | 85.2% | 0.86 |
 | Random Forest Classifier | 83.6% | 0.84 |
 | SVC | 82.0% | 0.82 |
+|**TabNet** | **88.5%** | **0.88** |
 
 The notebook includes detailed classification reports and confusion matrices for a comprehensive view of model performance.
 
