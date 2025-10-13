@@ -69,13 +69,19 @@ To run this project locally, you'll need Python and a few common libraries.
 
 You can install the necessary libraries using `pip`:
 
-```bash
+```bash```
 pip install pandas numpy matplotlib seaborn scikit-learn shap pytorch-tabnet torch
 
-### Prerequisites
-
-You can install the necessary libraries using `pip`:
-Bash
-
-git clone [YOUR_REPO_URL]
-cd [YOUR_REPO_NAME]
+## Steps
+1. Clone the repository:
+   ```bash
+   git clone [YOUR_REPO_URL]
+   cd [YOUR_REPO_NAME]
+2. Ensure Data Placement: Place the` heart_disease_data(1).csv` file in the correct path as referenced in the notebook.
+3. Launch Jupyter:
+   ```bash
+   jupyter notebook
+4. Open the Notebook: Open `Model_Trained(1).ipynb` and run all cells sequentially.
+   
+---
+Feel free to star the repository if you find this project helpful! Contributions and feedback are welcome.
